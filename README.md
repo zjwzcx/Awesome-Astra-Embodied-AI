@@ -12,7 +12,7 @@ Cases are grouped by workflow and ordered by publication date, newest first with
 - 🤖 [Zero-shot Control](#-zero-shot-control)
   - 🧪 [Deploy in Simulation](#-deploy-in-simulation) — 13 cases
   - 🌍 [Deploy in Real World](#-deploy-in-real-world) — 11 cases
-- 🧠 [Agentic Policy Calls](#-agentic-policy-calls) — 6 cases
+- 🧠 [Agentic Policy Calls](#-agentic-policy-calls) — 7 cases
 - 🔄 [Real-to-sim Replay / Data Rollout](#-real-to-sim-replay--data-rollout) — 9 cases
 - 🛠️ [Astra Builds RL Training Environments and Training](#-astra-builds-rl-training-environments-and-training) — 7 cases
 
@@ -292,6 +292,14 @@ Astra directly controls Piper through repeated visual pick-and-place attempts.
 ## 🧠 Agentic Policy Calls
 
 Astra performs high-level task understanding and decomposition, then calls a pretrained embodied foundation model for low-level control.
+
+#### Case 47: [Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions](https://dexs0.com/)
+
+**Source / Credit:** Anas Houssaini, François Hogan, Kenneth Shaw, Mustafa Mukadam, Nur Muhammad Mahi Shafiullah, Homanga Bharadhwaj, Jitendra Malik, and Julen Urain — [Project Page](https://dexs0.com/), [Paper](https://arxiv.org/abs/2611.38281).
+
+**Published:** 2026-11-27 (arXiv submission)
+
+GPT-6 Astra supplies a skill label and coarse hand trajectory; Dex-S0, a learned local controller, uses wrist-depth observations and finger proprioception to refine them into wrist and finger actions. In simulation, Astra with Dex-S0 achieves 80% success on spraying and 90% on toasting (10 zero-shot episodes per task). On five real-world tasks, it succeeds in at least four of five trials per task, including two tool-use tasks that direct Astra execution never completes. The controller is trained on robot demonstrations, and evaluation uses the same objects seen during training.
 
 #### Case 25: [SimEX: Simulation-Integrated Robotics AutoResearch](https://robo-simex.github.io/)
 
