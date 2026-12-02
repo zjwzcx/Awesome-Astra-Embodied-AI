@@ -14,7 +14,7 @@ Cases are grouped by workflow and ordered by publication date, newest first with
   - 🌍 [Deploy in Real World](#-deploy-in-real-world) — 11 cases
 - 🧠 [Agentic Policy Calls](#-agentic-policy-calls) — 6 cases
 - 🔄 [Real-to-sim Replay / Data Rollout](#-real-to-sim-replay--data-rollout) — 9 cases
-- 🛠️ [Astra Builds RL Training Environments and Training](#-astra-builds-rl-training-environments-and-training) — 7 cases
+- 🛠️ [Astra Builds RL Training Environments and Training](#-astra-builds-rl-training-environments-and-training) — 8 cases
 
 ## 📊 Public Benchmark & Evaluation Reports
 
@@ -446,6 +446,14 @@ Astra builds a replayable simulator from demonstrations, geometry, and physical 
 ## 🛠️ Astra Builds RL Training Environments and Training
 
 Workflows where Astra helps create environments, task definitions, training code, and experiment iterations.
+
+#### Case 48: [Cléo: From Robot-Use to Robot-Dev Agents](https://cleo.blog/)
+
+**Source / Credit:** Junyi Zhang, Wenli Xiao, Zihan Wang, Jiaxin Ge, et al. (UC Berkeley, Carnegie Mellon University, Magenta Labs / Impossible Inc.) — [Project Blog](https://cleo.blog/).
+
+**Published:** 2026 (blog citation; exact date not specified)
+
+Cléo uses frontier coding agents such as GPT-6 Astra and Claude Opus 5.5 to reconstruct a scene in simulation, develop teachers that generate demonstrations, and train student policies without task-specific human demonstrations. Simulation and real-robot feedback guide data and simulator refinement; the trained policies then control the robot in real time, with the coding agent outside the deployment control loop. The project reports 88.3% real-robot pickup success over 60 trials for its final policy checkpoint and demonstrates reactive manipulation and six-arm coordination.
 
 #### Case 40: [Dexterous Astra: Pen Spinning and Rubik's Cube](https://github.com/jianglongye/dexterous-astra)
 
