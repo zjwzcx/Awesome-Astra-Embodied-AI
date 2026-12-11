@@ -18,6 +18,7 @@ Cases are grouped by workflow and ordered by publication date, newest first with
 
 ## 📊 Public Benchmark & Evaluation Reports
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 GPT-6 Astra is introduced in the official [OpenAI announcement](https://openai.com/index/gpt-6-astra/). Below are public evaluation repositories and result reports for GPT-6 Astra in embodied-AI settings, ordered by publication date; results are reported by the respective maintainers and should be interpreted within each project's disclosed setup.
 
 - **[RoboCurve GPT-6 Astra evaluation](https://openai.robocurve.org/gpt-6-astra/)**: controlled YAM-arm comparison reporting 19/20 bowl-task completions and 80% fewer output tokens; published 2026-09-04.
