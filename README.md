@@ -39,6 +39,8 @@ GPT-6 Astra is introduced in the official [OpenAI announcement](https://openai.c
 - **[XDOF Ember-0](https://benchmarks.xdof.ai/)** ([report](https://www.xdof.ai/blog/evaluating-llms)): real-world bimanual manipulation benchmark spanning 16 tasks on YAM stations, with a 30-repetition-per-task protocol; GPT-6 Astra narrowly leads five evaluated models with 19.64% mean task success across 471 scored runs, versus 19.41% for GPT-6.1 Sol, with dexterity, tool use, and bimanual coordination remaining key weaknesses; published 2026-10-23.
 - **[LEASH / RoboRisk](https://zhuqinfeng1999.github.io/LEASH/)** ([paper](https://arxiv.org/abs/2611.14115), [code](https://github.com/zhuqinfeng1999/LEASH)): safety benchmark of 92 simulated and 13 real-robot tasks with GPT-6 Astra among the evaluated planners; Astra's harm rate is 11.23% in simulation and 15.38% on the real robot (13 runs), and the LEASH safety harness brings both to 0.00% while safe-success rate rises to 80.80% and 84.62%; published 2026-11-10.
 
+- **[RIFT](https://rift-team.github.io/)** ([paper](https://arxiv.org/abs/2611.41314), [code](https://github.com/JunhaoWu7/RIFT), [dataset](https://huggingface.co/datasets/JunhaoWu7/RIFT)): single-image benchmark evaluating GPT-6 Astra and other coding agents on constructing interactive indoor scenes in MuJoCo, Isaac Sim, and SAPIEN; checks appearance, structure, interaction, and clean code rebuilds, with simulated robot manipulation tests; published 2026-11-30 (arXiv submission).
+
 ## 🤖 Zero-shot Control
 
 ### 🧪 Deploy in Simulation
